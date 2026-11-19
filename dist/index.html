@@ -190,41 +190,11 @@ footer p{color:var(--ink-mute);max-width:46ch}
 .footer-contact a{color:#e8f1ec;text-underline-offset:4px}
 @media(max-width:680px){.nav .wrap{flex-wrap:wrap;gap:8px}.brand{flex:1}.profile-link{order:2}.links{order:3;width:100%;margin:0}.hero-meta{line-height:1.7}}
 </style>
-<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="arcade.css">
 
-<nav class="nav full" aria-label="Main navigation"><div class="wrap nav-inner">
-  <a class="brand" href="#top"><span class="brand-mark">✳</span> ARYA / STUDIO</a>
-  <div class="links" id="links"></div>
-  <a class="nav-contact" href="#contact">LET’S CONNECT <span aria-hidden="true">↗</span></a>
-</div></nav>
-
-<header class="hero full" id="top">
-  <div class="wrap hero-grid">
-    <div class="portrait-column">
-      <span class="vertical-note">HUMAN-CENTRED DESIGN / BENGALURU</span>
-      <figure class="hero-portrait"><div class="portrait-art"><img class="portrait-photo" src="assets/arya-cutout.png" alt="Arya Sogalad smiling"><span class="portrait-orbit" aria-hidden="true"></span></div><figcaption>ARYA SOGALAD · DESIGNER IN PROGRESS</figcaption></figure>
-      <div class="hero-seal" aria-hidden="true"><span>DESIGN<br>WITH<br>INTENT</span></div>
-    </div>
-    <div class="hero-copy">
-      <div class="hero-eyebrow"><span class="eyebrow-line"></span> PORTFOLIO / 2026</div>
-      <p class="hero-intro">A design student exploring the space between people, systems and the experiences we create for them.</p>
-      <h1>ARYA<br><span>SOGALAD</span><i>✳</i></h1>
-      <p class="hero-description">Research-led thinking. Playful prototypes. Real questions about how design shapes everyday life.</p>
-      <div class="hero-actions"><a class="hero-cta" href="#selected-work">EXPLORE THE WORK <span aria-hidden="true">↗</span></a><a class="hero-secondary" href="https://www.linkedin.com/in/arya-sogalad-a6299b416/" target="_blank" rel="noopener noreferrer">LINKEDIN</a></div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span>01 / 04 SELECTED PROJECTS</span></div>
-    </div>
-  </div>
-</header>
-
-<section class="about full" id="about"><div class="wrap">
-  <div class="section-kicker"><span>01 / ABOUT</span><span>DESIGN IS A WAY OF ASKING BETTER QUESTIONS</span></div>
-  <div class="about-grid"><div><h2>CURIOUS<br>BY DESIGN<span class="star">✳</span></h2><p class="about-lead">I’m Arya Sogalad, a Human-Centred Design student at Srishti Manipal Institute of Art, Design and Technology in Bengaluru.</p></div>
-  <div class="about-side"><p>My work moves from field research and systems thinking to digital interfaces and hands-on experiments. I use prototypes to make an idea tangible, test a question and keep learning.</p><div class="about-stats"><div><b>2025—29</b><span>SRISHTI MANIPAL</span></div><div><b>04</b><span>SELECTED PROJECTS</span></div></div></div></div>
-  <div class="method-strip"><span>OBSERVE</span><i>✳</i><span>CONNECT</span><i>✳</i><span>MAKE</span><i>✳</i><span>REFLECT</span></div>
-</div></section>
-
-<section class="work-overview full" id="selected-work"><div class="wrap"><div class="section-kicker"><span>02 / SELECTED WORK</span><span>2026 PROJECTS</span></div><div class="work-heading"><h2>IDEAS IN<br><em>MOTION.</em></h2><p>Four projects across service design, ethical interfaces, productivity tools and tangible interaction. Choose a project to see the research, screens and working prototype.</p></div><div id="work-index" class="work-index"></div></div></section>
-
+<nav class="nav full" aria-label="Main navigation"><div class="wrap nav-inner"><a class="brand" href="#top">Arya Sogalad</a><div class="links" id="links"></div></div></nav>
+<header class="hero full" id="top"><div class="wrap hero-grid"><div class="portrait-column"><img class="portrait-photo" src="assets/arya-cutout.png" alt="Arya Sogalad smiling"></div><div class="hero-copy"><h1>Arya<br>Sogalad</h1><p class="hero-college">Human-Centred Design student<br><strong>Srishti Manipal Institute of Art, Design and Technology</strong><br>Bengaluru, India</p><div class="hero-about" id="about"><h2>About me</h2><p>I explore how people use everyday systems, then turn what I learn into services, interfaces and interactive prototypes. This portfolio brings together four projects from my design studies.</p></div></div></div></header>
+<section class="arcade full" id="selected-work" aria-labelledby="arcade-heading"><div class="wrap"><div class="arcade-top"><div><span class="arcade-kicker">PROJECT ARCADE / 2026</span><h2 id="arcade-heading">Choose a project</h2></div><p>Move the joystick to browse all four projects. Select a project to explore its research, screens and prototype.</p></div><div class="arcade-machine"><div class="arcade-screen"><div class="arcade-hud"><span>ARYA’S WORK</span><span id="arcade-count">01 / 04</span></div><div class="arcade-display"><div class="arcade-art"><img id="arcade-image" alt=""></div><div class="arcade-story"><span id="arcade-type" class="arcade-type"></span><h3 id="arcade-title"></h3><p id="arcade-tag"></p><a id="arcade-open" class="arcade-open" href="#projects">OPEN PROJECT</a></div></div><div id="arcade-dots" class="arcade-dots" aria-label="Project positions"></div></div><div class="arcade-controls"><div class="arcade-control-header"><span>PLAYER ONE</span><span>READY</span></div><div class="joystick-area"><div class="joystick-ring"><div id="joystick" class="joystick" role="slider" tabindex="0" aria-label="Project joystick" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" aria-valuetext="Namma Thela"><span class="joystick-stick"></span></div></div></div><p class="arcade-instruction">DRAG THE STICK<br>LEFT OR RIGHT</p><div class="arcade-buttons"><button type="button" id="arcade-prev" aria-label="Previous project">◀</button><button type="button" id="arcade-next" aria-label="Next project">▶</button></div><p class="arcade-keyboard">KEYBOARD: ← → OR A D<br>GAMEPAD: LEFT STICK</p></div></div><p id="arcade-status" class="sr-only" aria-live="polite"></p></div></section>
 <main id="projects"></main>
 
 <footer class="full" id="contact"><div class="wrap"><div class="section-kicker"><span>03 / CONTACT</span><span>LET’S TALK DESIGN</span></div><div class="contact-grid"><div><p class="contact-overline">HAVE A QUESTION OR AN IDEA?</p><h2>LET’S MAKE<br>IT <em>HAPPEN.</em></h2><a class="contact-button" href="https://www.linkedin.com/in/arya-sogalad-a6299b416/" target="_blank" rel="noopener noreferrer">CONNECT ON LINKEDIN <span aria-hidden="true">↗</span></a></div><div class="contact-aside"><span class="contact-star">✳</span><p>Based in Bengaluru, India.<br>Studying Human-Centred Design at Srishti Manipal.</p><p class="prototype-note">The four prototypes run in your browser. Prices, calories and figures in the McDonald’s concept work are illustrative. These are university design projects and are not affiliated with McDonald’s.</p></div></div><div class="footer-bottom"><span>© 2026 ARYA SOGALAD</span><a href="#top">BACK TO TOP ↑</a></div></div></footer>
@@ -378,7 +348,7 @@ const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 let toastT; function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,1800)}
 
 /* nav + hero index */
-$('#links').innerHTML = '<a href="#about">ABOUT</a><a href="#selected-work">WORK</a><a href="#contact">CONTACT</a>'; 
+$('#links').innerHTML = '<a href="#about">ABOUT</a><a href="#selected-work">PROJECTS</a><a href="#contact">CONTACT</a>';  
 
 /* lightbox */
 const lb=$('#lb');
@@ -485,7 +455,21 @@ function wireExtra(root,d){
     try{navigator.clipboard.writeText(h).then(()=>toast('Copied '+h),()=>toast(h))}catch(_){toast(h)}});
 }
 
-$('#work-index').innerHTML=DATA.map((d,i)=>`<a class="work-card" href="#${d.id}"><div class="work-card-image"><img src="${IMG[d.gallery[0][1]]}" alt="${esc(d.title)} project preview" loading="lazy"><span class="work-card-open" aria-hidden="true">↗</span></div><div class="work-card-info"><span class="work-card-no">0${i+1} / ${esc(d.chips[0])}</span><h3>${esc(d.title)}</h3><p>${esc(d.tag)}</p></div></a>`).join('');
+const arcadeCoverKeys=['nt15-15','mh3-03','od14-14','ce6-06'];const arcadeItems=DATA.map((d,i)=>({id:d.id,title:d.title,type:d.chips[0],tag:d.tag,img:IMG[arcadeCoverKeys[i]]||IMG[d.gallery[0][1]]}));
+let arcadeIndex=0,arcadeLastMove=0;
+function showArcade(i){arcadeIndex=(i+arcadeItems.length)%arcadeItems.length;const d=arcadeItems[arcadeIndex];$('#arcade-image').src=d.img;$('#arcade-image').alt=d.title+' project preview';$('#arcade-title').textContent=d.title;$('#arcade-type').textContent=d.type;$('#arcade-tag').textContent=d.tag;$('#arcade-open').href='#'+d.id;$('#arcade-count').textContent=String(arcadeIndex+1).padStart(2,'0')+' / 04';$('#joystick').setAttribute('aria-valuenow',arcadeIndex+1);$('#joystick').setAttribute('aria-valuetext',d.title);$('#arcade-status').textContent=d.title+', project '+(arcadeIndex+1)+' of '+arcadeItems.length;$('#arcade-dots').innerHTML=arcadeItems.map((x,n)=>'<button type="button" data-index="'+n+'" aria-label="Select '+esc(x.title)+'" aria-current="'+(n===arcadeIndex)+'"></button>').join('')}
+function moveArcade(dir,throttle=false){let now=performance.now();if(throttle&&now-arcadeLastMove<220)return;arcadeLastMove=now;showArcade(arcadeIndex+dir)}
+$('#arcade-prev').onclick=()=>moveArcade(-1);$('#arcade-next').onclick=()=>moveArcade(1);
+$('#arcade-dots').onclick=e=>{const b=e.target.closest('button[data-index]');if(b)showArcade(+b.dataset.index)};
+const stick=$('#joystick');let joyPointer=null,joyX=0,joyY=0;
+function positionStick(x,y){const max=36;const len=Math.hypot(x,y);if(len>max){x=x/len*max;y=y/len*max}stick.style.setProperty('--jx',x+'px');stick.style.setProperty('--jy',y+'px')}
+function resetStick(){joyPointer=null;joyX=joyY=0;positionStick(0,0)}
+stick.addEventListener('pointerdown',e=>{joyPointer=e.pointerId;stick.setPointerCapture(e.pointerId);stick.focus();e.preventDefault()});
+stick.addEventListener('pointermove',e=>{if(e.pointerId!==joyPointer)return;const r=stick.getBoundingClientRect();joyX=e.clientX-r.left-r.width/2;joyY=e.clientY-r.top-r.height/2;positionStick(joyX,joyY);if(joyX>28)moveArcade(1,true);else if(joyX<-28)moveArcade(-1,true);else if(joyY>28)moveArcade(1,true);else if(joyY<-28)moveArcade(-1,true)});
+stick.addEventListener('pointerup',resetStick);stick.addEventListener('pointercancel',resetStick);
+stick.addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','d','D','s','S'].includes(e.key)){e.preventDefault();moveArcade(1)}else if(['ArrowLeft','ArrowUp','a','A','w','W'].includes(e.key)){e.preventDefault();moveArcade(-1)}else if(e.key==='Enter'){e.preventDefault();location.hash=arcadeItems[arcadeIndex].id}});
+let gamepadPressed=false,gamepadButtonPressed=false;function gamepadLoop(){const pad=navigator.getGamepads?.()[0];if(pad){const ax=pad.axes[0]||0;if(Math.abs(ax)>.55){if(!gamepadPressed){moveArcade(ax>0?1:-1,true);gamepadPressed=true}}else gamepadPressed=false;if(pad.buttons[0]?.pressed&&!gamepadButtonPressed){$('#arcade-open').click();gamepadButtonPressed=true}else if(!pad.buttons[0]?.pressed)gamepadButtonPressed=false}requestAnimationFrame(gamepadLoop)}requestAnimationFrame(gamepadLoop);
+showArcade(0);
 const main=$('#projects');DATA.forEach((d,i)=>main.appendChild(section(d,i)));
 
 /* active nav link */
