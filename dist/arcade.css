@@ -8,3 +8,42 @@ html{scroll-behavior:smooth;scroll-padding-top:74px}body{overflow-x:hidden}
 @media(max-width:1000px){.arcade-machine{grid-template-columns:minmax(0,1fr) 190px}.arcade-controls{padding:14px}.joystick-ring{width:145px;height:145px}.arcade-display{grid-template-columns:1fr 1fr}.arcade-story h3{font-size:clamp(2rem,4vw,3rem)}}
 @media(max-width:760px){.nav .wrap{flex-wrap:nowrap}.nav .links{order:initial;width:auto;margin-left:auto;justify-content:flex-end;gap:12px}.nav .links a{font-size:.68rem}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;min-height:0;align-items:end}.portrait-column{height:auto;min-height:0}.portrait-photo{max-height:520px;width:100%}.hero-copy{padding:45px 0}.hero h1{font-size:clamp(3rem,8vw,4rem)}.hero-college{font-size:.82rem;margin-bottom:20px}.hero-about{padding-top:15px}.hero-about h2{font-size:1rem}.hero-about p{font-size:.85rem;line-height:1.55}.arcade-top{display:block}.arcade-top p{margin-top:18px}.arcade-machine{grid-template-columns:1fr}.arcade-screen{min-height:0}.arcade-controls{border-left:0;border-top:2px solid #8492bd;display:grid;grid-template-columns:1fr auto 1fr;column-gap:14px;align-items:center}.arcade-control-header,.arcade-keyboard{display:none}.joystick-area{min-height:135px}.joystick-ring{width:118px;height:118px}.joystick{width:52px;height:52px}.arcade-instruction{font-size:.58rem}.arcade-buttons{margin:0}.arcade-buttons button{width:39px;height:36px}.intro{grid-template-columns:1fr}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.fact{display:block;border-top:1px solid var(--line)}.fact b{display:block;margin-bottom:6px}}
 @media(max-width:560px){.nav .wrap{flex-wrap:wrap;gap:9px;padding:12px 0}.brand{flex:1}.nav .links{order:2;width:100%;justify-content:space-between;gap:10px}.hero-grid{grid-template-columns:1fr;gap:0;display:flex;flex-direction:column}.portrait-column{height:390px;order:1;width:100%;align-items:flex-end}.portrait-photo{height:390px;width:auto;max-width:100%;max-height:none;object-fit:contain}.hero-copy{order:2;padding:25px 0 38px;width:100%}.hero h1{font-size:clamp(3.8rem,15vw,5.5rem);margin-bottom:16px}.hero-college{font-size:.91rem;margin-bottom:22px}.hero-about p{font-size:1rem}.arcade{padding-block:45px}.arcade-top h2{font-size:3.2rem}.arcade-screen{padding:14px}.arcade-display{display:flex;flex-direction:column;align-items:stretch;gap:13px;padding-top:20px}.arcade-art{aspect-ratio:1.6}.arcade-story{padding:4px}.arcade-story h3{font-size:2.5rem;margin:7px 0}.arcade-story p{font-size:.86rem;margin-bottom:15px}.arcade-open{padding:10px 13px;font-size:.7rem}.arcade-controls{grid-template-columns:1fr 1fr;gap:8px}.arcade-instruction{display:none}.joystick-area{min-height:120px}.arcade-buttons{justify-content:center}.facts{grid-template-columns:1fr;gap:0}.fact{display:flex}.ph h2{font-size:clamp(2.9rem,13vw,4rem)}.proj .wrap{max-width:100%}.tab{font-size:.65rem}.stage img{max-height:300px}.thumbs button{width:70px}}
+
+/* Fluid sizing across short laptops, large desktops and narrow phones. */
+.wrap{max-width:clamp(1180px,82vw,1540px)}
+.nav .links a{font-size:.875rem}
+.hero-grid{max-width:clamp(1180px,82vw,1540px);min-height:clamp(620px,70svh,780px);min-height:clamp(620px,70vh,780px);grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+.portrait-photo{height:min(100%,760px);width:auto;max-width:none;max-height:none}
+.hero h1{font-size:clamp(4rem,5.6vw,8.5rem)}
+.hero-college{font-size:clamp(1rem,1.06vw,1.22rem);margin-bottom:clamp(20px,3vw,38px)}
+.hero-about p{font-size:clamp(1rem,1.05vw,1.22rem);max-width:55ch}
+.arcade-top h2{font-size:clamp(2.6rem,5vw,5.6rem)}
+.arcade-top p,.arcade-story p{font-size:1rem}
+.proj .wrap{max-width:clamp(1050px,74vw,1450px)}
+.ph h2{font-size:clamp(2.8rem,4.1vw,5.2rem)}
+.intro{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,75px)}
+.intro p{font-size:1rem;line-height:1.65;max-width:68ch}
+.fact span{font-size:.875rem}
+.stage img{max-height:min(65svh,620px);max-height:min(65vh,620px)}
+@media(min-width:1700px){.hero-about{max-width:650px}.hero-copy{padding:58px 0}.arcade-screen{min-height:540px}.arcade-art{max-height:500px}}
+@media(max-width:1000px){.wrap,.hero-grid,.proj .wrap{max-width:100%}.hero-grid{min-height:580px}.portrait-photo{height:min(100%,600px)}.intro{gap:25px}}
+@media(max-width:760px){.hero-grid{min-height:0;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)}.portrait-photo{height:auto;width:100%;max-width:100%;max-height:520px}.hero-about p,.hero-college,.arcade-story p,.intro p{font-size:1rem}.intro{grid-template-columns:1fr}.stage img{max-height:500px}}
+@media(max-width:560px){.nav .links a{font-size:.78rem}.hero-grid{display:flex;min-height:0}.portrait-column{height:clamp(270px,48svh,400px);height:clamp(270px,48vh,400px)}.portrait-photo{height:100%;width:auto;max-width:100%;max-height:none}.hero-copy{padding:clamp(20px,4vh,34px) 0 36px}.hero h1{font-size:clamp(3.25rem,14.5vw,5.5rem)}.hero-college{font-size:1rem}.hero-about p{font-size:1rem}.arcade-story p{font-size:1rem}.stage img{max-height:min(50svh,360px);max-height:min(50vh,360px)}.fact span{font-size:.875rem}}
+
+/* The first screen is a complete hero; the arcade begins after it. */
+:root{--nav-height:60px}
+.hero{min-height:calc(100vh - var(--nav-height));min-height:calc(100svh - var(--nav-height));display:flex}
+.hero-grid{width:100%;min-height:calc(100vh - var(--nav-height));min-height:calc(100svh - var(--nav-height))}
+@media(max-width:560px){:root{--nav-height:84px}.hero,.hero-grid{min-height:calc(100vh - var(--nav-height));min-height:calc(100svh - var(--nav-height))}}
+
+/* Do not let the square source image determine the hero's height. */
+@media(min-width:761px){.portrait-column{height:auto;align-self:stretch}.portrait-photo{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:min(76vh,1100px);height:min(76svh,1100px);width:auto;max-width:none;max-height:100%}}
+@media(max-width:760px){.portrait-column{height:auto}.portrait-photo{position:relative;left:auto;bottom:auto;transform:none;height:auto;width:100%;max-width:100%;max-height:520px}}
+@media(max-width:560px){.portrait-column{height:clamp(270px,48vh,400px);height:clamp(270px,48svh,400px)}.portrait-photo{height:100%;width:auto;max-width:100%;max-height:none}}
+html{scroll-behavior:auto}
+.proj{scroll-margin-top:0}
+.project-more{border-top:1px solid var(--line);margin:14px 0;padding-top:12px}.project-more summary{cursor:pointer;font-weight:700;font-size:.95rem;text-decoration:underline;text-underline-offset:4px}.project-more summary:hover{color:var(--hi)}.project-more p{margin-top:13px}
+@media(min-width:1200px){.proj{min-height:calc(100vh - 60px);min-height:calc(100svh - 60px);display:flex;align-items:center}.proj .wrap{width:100%;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);grid-template-areas:"heading tabs" "copy panel";column-gap:clamp(30px,3vw,65px);align-items:start}.proj .ph{grid-area:heading}.proj .intro{grid-area:copy;display:block;margin-top:22px}.proj .facts{margin-top:15px}.proj .tabs{grid-area:tabs;align-self:end;justify-content:flex-start;margin:0}.proj .panel{grid-area:panel;margin-top:20px}.proj .stage img{max-height:min(52vh,520px);max-height:min(52svh,520px)}.proj .demo{grid-template-columns:minmax(0,1fr)}.proj .side{order:-1}.proj .side p{max-width:60ch}.proj .device iframe{height:min(620px,65svh)}.proj .laptop iframe{height:min(500px,58svh)}}
+@media(min-width:1200px){.proj{padding-block:clamp(30px,3vw,52px)}.proj .ph h2{font-size:clamp(2.8rem,3.5vw,4.5rem)}.proj .stage img{max-height:min(40vh,340px);max-height:min(40svh,340px)}.proj .thumbs button{width:76px}.proj .thumbs{padding-top:7px;padding-bottom:4px}.proj .panel{margin-top:14px}}
+@media(min-width:1200px) and (max-height:800px){.proj{padding-block:30px}.proj .stage img{max-height:260px}.proj .thumbs button{width:62px}.proj .thumbs{padding-top:4px;padding-bottom:2px}.proj .ph h2{font-size:clamp(2.8rem,3.3vw,4.1rem)}.proj .intro p{line-height:1.5}.proj .fact{padding:6px 0}}
+@media(min-width:1200px) and (max-height:800px){.proj .chips{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;padding-bottom:3px}.proj .chip{flex:none}.proj .cap{display:grid;grid-template-columns:minmax(0,1fr) auto;max-height:52px;overflow:hidden;align-items:start}.proj .cap p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:.82rem;line-height:1.35}.proj .cap .mono{white-space:nowrap}}
