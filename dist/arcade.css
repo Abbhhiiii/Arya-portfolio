@@ -89,3 +89,11 @@ html{scroll-behavior:auto}
 .contact-arrow {
   margin-inline-start: auto;
 }
+
+.contact-group-heading {
+  margin: 24px 0 8px;
+  color: var(--white);
+  font: 700 1rem 'DM Sans', sans-serif;
+  text-transform: none;
+  letter-spacing: normal;
+}
